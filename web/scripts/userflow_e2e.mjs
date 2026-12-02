@@ -16,8 +16,8 @@ const __dir = path.dirname(fileURLToPath(import.meta.url));
 const WEB = path.resolve(__dir, "..");
 const OUT = path.join(WEB, "tests", "_e2e");
 mkdirSync(OUT, { recursive: true });
-const FRONT = "http://127.0.0.1:3000";
-const API = "http://127.0.0.1:8000";
+const FRONT = process.env.E2E_FRONT || "http://127.0.0.1:3000";
+const API = process.env.E2E_API || "http://127.0.0.1:8000";
 
 // web/lib/sample.ts 에서 BIZ_2022 성적표 텍스트를 뽑는다
 const src = readFileSync(path.join(WEB, "lib", "sample.ts"), "utf-8");
