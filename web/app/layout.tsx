@@ -40,6 +40,9 @@ export default function RootLayout({
           href={PRETENDARD}
           media="print"
           data-font="pretendard"
+          // SWAP_FONT 가 하이드레이션 전에 글꼴이 캐시돼 있으면 media 를 'all' 로
+          // 바꿔 둔다. 그 의도된 DOM 변경을 React 가 불일치로 경고하지 않게 한다.
+          suppressHydrationWarning
         />
         <script dangerouslySetInnerHTML={{ __html: SWAP_FONT }} />
         <noscript>

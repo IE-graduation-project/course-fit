@@ -63,3 +63,7 @@ data/_archive/
 
 # 내부 전략 문서(공개 커밋 안 함)
 docs/_내부_*
+
+# 유저 흐름 감사 생성물(하네스는 올리고 결과물은 무시)
+tests/_userflow_findings.json
+web/tests/_e2e/
